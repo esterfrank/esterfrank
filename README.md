@@ -3,48 +3,6 @@ Software Engineering student with a strong interest in combining **technology, h
 
 Currently developing academic and technical projects focused on structured web content, historical documentation, and front/back-end development.
 
----
-
-## Featured Project
-
-### Mileva Marić's Archives
-
-Static website dedicated to documenting the life, family history, and historical context of Mileva Marić and her family.
-
-Live project:
-https://esterfrank.github.io/Mileva-Maric-Archives/
-
-Repository:
-https://github.com/esterfrank/mileva-maric-archives
-
----
-
-## Technical Skills
-
-**Languages and Technologies**
-
-* HTML5
-* CSS3
-* JavaScript
-* Java
-* Python
-* SQL
-* Git
-* Basic DOM Manipulation
-* Responsive Layout Design
-
----
-
-## Academic Background
-
-**Software Engineering — UniSatc**
-Brazil
-
-**Summer History Course — University of Cambridge**
-United Kingdom — 2022
-
----
-
 ## Contact
 
 Linkedln:
@@ -52,6 +10,3 @@ https://www.linkedin.com/in/esterfrank/
 
 E-mail:
 esterschulterserafim@gmail.com
-
-Location:
-Brazil
